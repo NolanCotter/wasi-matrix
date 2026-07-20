@@ -1,0 +1,23 @@
+[package]
+name = "wasi-matrix"
+version = "0.1.0"
+edition = "2024"
+description = "Reproducible local WebAssembly runtime compatibility matrices"
+license = "Apache-2.0"
+repository = "https://github.com/example/wasi-matrix"
+keywords = ["wasm", "wasi", "component-model", "testing"]
+categories = ["command-line-utilities", "wasm"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+toml = "0.8"
+
+[dev-dependencies]
+tempfile = "3.15"
+
+[lints.rust]
+unsafe_code = "forbid"

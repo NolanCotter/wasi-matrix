@@ -1,0 +1,2 @@
+#compdef wasi-matrix
+_arguments '1:command:(runtimes inspect run test report init)' '*:file:_files'

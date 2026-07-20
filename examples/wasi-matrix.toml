@@ -1,0 +1,11 @@
+[[fixture]]
+name = "hello-preview1"
+component = "fixtures/hello.wasm"
+arguments = []
+environment_allowlist = []
+preopened_directories = []
+expected_stdout = "hello\n"
+expected_stderr = ""
+expected_exit_status = 0
+timeout_seconds = 5
+required_runtime_capabilities = ["arguments"]
