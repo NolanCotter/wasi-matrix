@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Reproducible local WebAssembly runtime compatibility matrices"
 license = "Apache-2.0"
-repository = "https://github.com/example/wasi-matrix"
+repository = "https://github.com/NolanCotter/wasi-matrix"
 keywords = ["wasm", "wasi", "component-model", "testing"]
 categories = ["command-line-utilities", "wasm"]
 
